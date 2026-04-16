@@ -1,0 +1,40 @@
+:root {
+  --bg: #0b0b10;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  /*overflow: hidden;*/
+}
+
+svg {
+  width: 100vw;
+  height: 100vh;
+  display: block;
+  background: radial-gradient(circle at center, #0d0d18 0%, #07070c 100%);
+}
+
+/* Star styling */
+.star {
+  fill: white;
+  opacity: 0.7;
+
+  /* smooth visual transitions */
+  transition: opacity 0.08s linear, filter 0.08s linear;
+
+  filter: drop-shadow(0 0 2px rgba(255, 255, 255, 0.4));
+}
+
+.space {
+  inset: 0;
+  z-index: -1; /* pushes it behind content */
+  pointer-events: none; /* allows clicking UI above it */
+}
+
+/* SVG fills screen */
+.space svg {
+  width: 100vw;
+  height: 100vh;
+  display: block;
+}
